@@ -1,0 +1,1 @@
+http://172.25.137.130:80/server_motd.html
